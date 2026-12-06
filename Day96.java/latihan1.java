@@ -1,7 +1,7 @@
 
 import java.util.Scanner;
 
-public class LuasPersegi {
+public class latihan1 {
     static int hitungLuas(int sisi) {
         return sisi * sisi;
     }
